@@ -18,7 +18,7 @@ books:
 
 ## 作者简介
 
-玛鲁霞·纳夫卡（Маруся Навка，2001年生于圣彼得堡）是诗人、朋克、音乐人，长诗《狗的痣》（Собачья родинка）的作者，2025年 [[voxcatoblepae|Vox Catoblepae]] 获奖者。
+玛鲁霞·纳夫卡（Маруся Навка，2001年生于圣彼得堡）是诗人、朋克、音乐人，长诗《狗的痣》（Собачья родинка）和诗集[[biastape|《斜裁滚边》]]的作者，2025年 [[voxcatoblepae|Vox Catoblepae]] 获奖者。
 
 *摄影：[[asp|小亚历山大·斯皮里多诺夫]]，2026*
 
@@ -40,7 +40,7 @@ books:
 ### 奖项
 
 - [[voxcatoblepae|Vox Catoblepae]]，2025年。
-- [Брунделяк моего сердца](https://vk.com/prbrundulyak)，2025年，入围短名单。
+- [Брунделяк моего сердца](https://vk.com/prbrundulyak)，2025年。
 
 <span id="библиография"></span>
 
@@ -53,11 +53,22 @@ books:
 
 ## 访谈
 
-- [[interviews/marusya-navka-kosaya-beyka|谈《斜裁滚边》、诗歌、音乐与戏剧]]，2026年8月。
+- [玛鲁霞·纳夫卡：现实的碎片](https://telegra.ph/MARUSYA-NAVKA-KUSOCHKI-REALNOSTI-11-30)，[森林作者](https://t.me/lesnieavtory)，2026年11月。
+
+- [[interviews/marusya-navka-kosaya-beyka|谈《斜裁滚边》、诗歌、音乐与戏剧]]，Catoblepas，2026年8月。
+
+<span id="стихи"></span>
+
+## 诗歌
+
+- [Waves](https://waves.rs/authors/212)
+- [Polutona](https://polutona.ru/?show=marusya_navka)
 
 <span id="музыка"></span>
 
 ## 音乐
+
+- 独立流行乐队“бобок”，反民谣 / weird pop 专辑[《谢谢你，玛丽亚》（Спасибо, Мария）](https://zvonko.link/eto)，2026年。
 
 - 独立流行乐队“бобок”，专辑[《谢谢你，玛丽亚》（Спасибо, Мария）](https://zvonko.link/spasibomaria)，2026年。
 
