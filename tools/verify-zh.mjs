@@ -9,7 +9,7 @@ const pages = fs
   .readdirSync("content", { recursive: true })
   .filter((file) => file.endsWith(".md"))
   .filter((file) => /\nlang: zh-CN\r?\n/.test(fs.readFileSync(path.join("content", file), "utf8")))
-assert.equal(pages.length, 59)
+assert.equal(pages.length, 60)
 const base = "https://zh.catoblepaspress.ru/"
 const problems = []
 for (const file of pages) {
@@ -18,12 +18,19 @@ for (const file of pages) {
   assert.match(html, /<html lang="zh-CN"/)
   assert.doesNotMatch(html, /class="translation-notice"/)
   const imageUrl = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1]
-  assert.ok(imageUrl?.startsWith(base))
+  assert.ok(imageUrl?.startsWith(base) || imageUrl?.startsWith("https://media.catoblepaspress.ru/"))
   assert.doesNotMatch(imageUrl, /\[\[|static\/og-image/)
   assert.match(html, /<meta property="og:image:type" content="image\/webp"/)
-  const card = fs.readFileSync(
-    path.join("public", decodeURIComponent(new URL(imageUrl).pathname.slice(1))),
-  )
+  let card
+  if (imageUrl.startsWith(base)) {
+    card = fs.readFileSync(
+      path.join("public", decodeURIComponent(new URL(imageUrl).pathname.slice(1))),
+    )
+  } else {
+    const response = await fetch(imageUrl, { signal: AbortSignal.timeout(15000) })
+    assert.ok(response.ok, `Social image unavailable: ${imageUrl}`)
+    card = Buffer.from(await response.arrayBuffer())
+  }
   assert.equal(card.toString("ascii", 0, 4), "RIFF")
   assert.equal(card.toString("ascii", 8, 12), "WEBP")
   const canonical = new URL(slug === "index" ? "" : slug.replace(/\/index$/, "/"), base)

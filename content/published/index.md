@@ -11,13 +11,13 @@ aliases:
 
 ## 图书目录
 
-### [[angst-und-anwesenheit|Angst und Anwesenheit — 尤里·奥列涅夫]]
+### [[published/angst-und-anwesenheit|Angst und Anwesenheit — 尤里·奥列涅夫]]
 
 首部诗集。纸质版与电子版正在筹备出版。
 
 ![Angst und Anwesenheit](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
 
-**[[angst-und-anwesenheit#意向登记|登记订购意向 →]]**
+**[[published/angst-und-anwesenheit#意向登记|登记订购意向 →]]**
 
 ### [[new-ideas-in-art|《艺术中的新观念》——叶夫根尼·梅德韦杰夫]]
 艺术著作，2026年。正在筹备出版。
