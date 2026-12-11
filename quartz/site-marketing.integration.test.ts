@@ -47,7 +47,7 @@ test("homepage offers current routes for reading, participation, support, and di
   const homepage = readFileSync(join(process.cwd(), "content", "index.md"), "utf8")
   const bookclub = readFileSync(join(process.cwd(), "content", "projects", "bookclub.md"), "utf8")
 
-  assert.match(homepage, /\[\[published\/biastape#订购\|/)
+  assert.match(homepage, /\[\[published\/angst-und-anwesenheit#意向登记\|/)
   assert.match(homepage, /\[\[journal\/index\|/)
   assert.match(homepage, /\[\[projects\/filmclub\|/)
   assert.match(homepage, /\[\[projects\/bookclub\|/)
