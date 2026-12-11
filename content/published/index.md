@@ -15,7 +15,7 @@ aliases:
 
 首部诗集。纸质版与电子版正在筹备出版。
 
-![Angst und Anwesenheit](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
+<img src="https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp" alt="Angst und Anwesenheit" width="420" style="max-width: 100%; height: auto;" loading="lazy">
 
 **[[published/angst-und-anwesenheit#意向登记|登记订购意向 →]]**
 
