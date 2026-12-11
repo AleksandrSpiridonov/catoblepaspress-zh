@@ -103,6 +103,10 @@ avatar: "https://media.catoblepaspress.ru/authors/olenev/portrait.webp"
 便能以思想的珍珠  
 打动人们的心  
 
+## 图书
+
+- [[published/angst-und-anwesenheit|Angst und Anwesenheit]] — 首部诗集。纸质版与电子版正在筹备出版。
+
 <span id="участие-в-журнале"></span>
 
 ## 杂志刊载
