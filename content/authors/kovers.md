@@ -2,6 +2,7 @@
 aliases:
   - Константин Верстуков
 title: 康斯坦丁·韦尔斯图科夫
+avatar: https://media.catoblepaspress.ru/authors/kovers/kovers.webp
 lang: zh-CN
 description: 幻想文学作家、语言学家、人造语言创作者，中篇小说系列《两大帝国传奇》的作者
 tags:
@@ -9,6 +10,7 @@ tags:
   - 语言学家
 ---
 
+<img src="https://media.catoblepaspress.ru/authors/kovers/kovers.webp" alt="康斯坦丁·韦尔斯图科夫" loading="lazy">
 
 <span id="об-авторе"></span>
 
